@@ -1,0 +1,32 @@
+# Ignore all XML files
+*.xml
+
+# Ignore all common image files
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.webp
+
+images/*.jpg
+annotations/*.xml
+temp/
+
+# You can also ignore files in specific directories
+# For example, ignore all XML files in a 'config' directory
+config/*.xml
+
+# You can also use a double asterisk to match files or directories anywhere in the repository
+# For example, ignore all PNG files in any 'build' directory at any level
+**/build/*.png
+
+# Ignore all contents within a directory and its subdirectories
+# For example, ignore all files and folders inside a 'logs' directory
+logs/**
+
+# If you have a specific file you want to ignore, despite a broader rule
+# For example, ignore all .log files but not 'important.log'
+*.log
+!important.log
